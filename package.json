@@ -1,6 +1,6 @@
 {
   "name": "@react-native-community/template",
-  "version": "0.89.0-rc.4-96b34eb",
+  "version": "0.89.0-rc.5-74ef6aa",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -12,7 +12,7 @@
   "scripts": {
     "format": "prettier --write .",
     "test": "jest",
-    "version": "0.89.0-rc.4"
+    "version": "0.89.0-rc.5"
   },
   "type": "commonjs",
   "files": [
