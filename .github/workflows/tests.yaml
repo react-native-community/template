@@ -20,4 +20,11 @@ jobs:
       - name: Run unit tests
         run: npm install && npm test
       - name: Run template unit tests
-        run: cd template && npm install && npm test
+        run: |
+          # Nightly dist-tags can advance at different times. Use the latest
+          # published dev-middleware version as a common version for all RN
+          # packages so npm does not request an unpublished transitive version.
+          nightly_version=$(npm view @react-native/dev-middleware@nightly version)
+          node scripts/updateReactNativeVersion.js "$nightly_version"
+          cd template
+          npm install && npm test
